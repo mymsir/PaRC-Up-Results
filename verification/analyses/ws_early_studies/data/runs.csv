@@ -1,0 +1,37 @@
+id,series,seed,configuration,epochs,selected_epoch,selected_pct,last_pct,tail_pct,control_id,control,operation
+WS01,position,42,GSA,80,52,50.156543,49.138707,49.248666,,,Intact encoder
+WS02,position,42,V0_s1_b1,80,56,48.273567,47.607007,47.665559,WS01,GSA,"Stage 2, last 1 block, identity mixer with projections and residual retained"
+WS03,position,42,R3_s1_b1_k4,80,62,48.329198,47.671066,47.875462,WS02,V0_s1_b1,"Stage 2, last 1 block, semantic reference with local update and coarse correction, 4 steps"
+WS04,position,42,V0_s2_b1,80,68,49.566877,49.089002,49.014380,WS01,GSA,"Stage 3, last 1 block, identity mixer with projections and residual retained"
+WS05,position,42,R3_s2_b1_k4,80,49,49.989158,48.899106,49.022667,WS04,V0_s2_b1,"Stage 3, last 1 block, semantic reference with local update and coarse correction, 4 steps"
+WS06,position,42,V0_s2_b2,80,55,48.944587,48.224901,48.103519,WS01,GSA,"Stage 3, last 2 blocks, identity mixer with projections and residual retained"
+WS07,position,42,R3_s2_b2_k4,80,50,49.431626,48.484464,48.432860,WS06,V0_s2_b2,"Stage 3, last 2 blocks, semantic reference with local update and coarse correction, 4 steps"
+WS08,position,42,V0_s2_b4,80,42,48.641709,47.224932,47.207254,WS01,GSA,"Stage 3, last 4 blocks, identity mixer with projections and residual retained"
+WS09,position,42,R1_s2_b4_k4,80,42,48.150998,47.245825,47.250064,WS08,V0_s2_b4,"Stage 3, last 4 blocks, semantic reference and local update, 4 steps"
+WS10,position,42,R2_s2_b4_k4,80,50,48.743961,47.563728,47.525281,WS08,V0_s2_b4,"Stage 3, last 4 blocks, geometric reference with local update and coarse correction, 4 steps"
+WS11,position,42,R3_s2_b4_k1,80,63,48.491176,47.855882,47.810036,WS08,V0_s2_b4,"Stage 3, last 4 blocks, semantic reference with local update and coarse correction, 1 step"
+WS12,position,42,R3_s2_b4_k2,80,66,48.648123,47.837401,47.844671,WS08,V0_s2_b4,"Stage 3, last 4 blocks, semantic reference with local update and coarse correction, 2 steps"
+WS13,position,42,R3_s2_b4_k4,80,63,48.909769,48.251544,48.239343,WS08,V0_s2_b4,"Stage 3, last 4 blocks, semantic reference with local update and coarse correction, 4 steps"
+WS14,four_block_repeat,43,R1_s2_b4_k4,80,26,48.504729,46.915785,46.851965,,,"Stage 3, last 4 blocks, semantic reference and local update, 4 steps"
+WS15,four_block_repeat,43,R3_s2_b4_k4,80,40,48.308287,45.886657,45.976570,WS14,R1_s2_b4_k4,"Stage 3, last 4 blocks, semantic reference with local update and coarse correction, 4 steps"
+WS16,two_block,43,GSA,80,60,48.141677,47.539879,47.726111,,,Intact encoder
+WS17,two_block,43,V0_s2_b2,80,26,48.767978,47.642239,47.514029,WS16,GSA,"Stage 3, last 2 blocks, identity mixer with projections and residual retained"
+WS18,two_block,43,R3_s2_b2_k4,80,26,48.964137,47.252119,47.241042,WS16,GSA,"Stage 3, last 2 blocks, semantic reference with local update and coarse correction, 4 steps"
+WS19,two_block,44,GSA,80,55,48.939302,48.262461,48.243745,,,Intact encoder
+WS20,two_block,44,V0_s2_b2,80,22,47.283326,46.317381,46.345701,WS19,GSA,"Stage 3, last 2 blocks, identity mixer with projections and residual retained"
+WS21,two_block,44,R3_s2_b2_k4,80,36,48.405669,46.266201,46.301149,WS19,GSA,"Stage 3, last 2 blocks, semantic reference with local update and coarse correction, 4 steps"
+WS22,two_block,43,L1_DW3_VALUE,80,19,47.856142,46.754152,46.751588,WS16,GSA,Depthwise 3 x 3 convolution on two value paths
+WS23,two_block,43,SRS_T1_blockmean,80,59,48.359961,47.961278,47.938054,,,Reference strength averaged within each block
+WS24,two_block,43,SRS_T2_spatial,80,40,48.352569,47.610475,47.600812,WS23,SRS_T1_blockmean,Reference strength varies by edge
+WS25,pre_OCR,43,L0,80,55,48.7681,48.2539,48.2033,,,Two R3 blocks with no added pre-OCR correction
+WS26,pre_OCR,43,C0,80,51,48.0758,47.6399,47.5632,WS25,L0,Conventional fusion before OCR
+WS27,pre_OCR,43,Q4,80,55,48.4235,47.5245,47.4854,WS25,L0,Coarse and fine decomposition with four quadratic updates
+WS28,pre_OCR,43,P1_4,80,32,48.0760,47.3579,47.2697,WS25,L0,"Pseudo-Huber, one group, four steps"
+WS29,pre_OCR,43,P4_4,80,66,48.4369,48.1931,48.1792,WS25,L0,"Pseudo-Huber, four groups, four steps"
+WS30,pre_OCR,43,P4_1,80,52,48.9902,47.7822,47.8033,WS25,L0,"Pseudo-Huber, four groups, one step"
+WS31,pre_OCR,44,L0,80,41,47.9114,46.2154,46.2308,,,Two R3 blocks with no added pre-OCR correction
+WS32,pre_OCR,44,C0,80,40,47.7180,45.8490,45.7629,WS31,L0,Conventional fusion before OCR
+WS33,pre_OCR,44,Q4,80,58,47.6223,46.7357,46.7651,WS31,L0,Coarse and fine decomposition with four quadratic updates
+WS34,pre_OCR,44,P1_4,80,21,47.9837,45.6426,45.7602,WS31,L0,"Pseudo-Huber, one group, four steps"
+WS35,pre_OCR,44,P4_4,80,37,47.7883,46.4254,46.4629,WS31,L0,"Pseudo-Huber, four groups, four steps"
+WS36,pre_OCR,44,P4_1,80,48,47.9928,46.4649,46.6001,WS31,L0,"Pseudo-Huber, four groups, one step"

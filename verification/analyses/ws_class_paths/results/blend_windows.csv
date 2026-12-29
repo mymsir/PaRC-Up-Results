@@ -1,0 +1,3 @@
+﻿contrast,metric,first_epoch,last_epoch,paired_per_seed,s43_pp,s44_pp,equal_seed_mean_pp,wins43,wins44,ties43,ties44,source
+AB-A minus AB-B,mIoU15,1,71,71,0.4228854679,0.4254156583,0.4241505631,54,53,0,0,ws_decoder_counts/data/counts_18_classes.npz
+AB-A minus AB-B,mIoU15,62,71,10,1.1362931681,0.8663615870,1.0013273775,10,10,0,0,ws_decoder_counts/data/counts_18_classes.npz

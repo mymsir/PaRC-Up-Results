@@ -1,0 +1,13 @@
+protocol,left,right,metric,s43_pp,s44_pp,mean_pp
+train64_fixed17,select,mass,mIoU,0.2135580224,0.1681161367,0.1908370796
+train64_fixed17,select,mass,PA,0.1396687826,0.1351521810,0.1374104818
+train64_fixed17,select,native,mIoU,0.2714045979,0.1793968202,0.2254007091
+train64_fixed17,select,native,PA,0.1759592692,0.1835378011,0.1797485352
+train64_fixed17,mass,native,mIoU,0.0578465755,0.0112806835,0.0345636295
+train64_fixed17,mass,native,PA,0.0362904867,0.0483856201,0.0423380534
+development64_GT_present,select,mass,mIoU,-0.0154909071,0.1857481136,0.0851286032
+development64_GT_present,select,mass,PA,0.0112050374,0.0123392741,0.0117721558
+development64_GT_present,select,native,mIoU,0.1396956498,-0.0937479080,0.0229738709
+development64_GT_present,select,native,PA,0.0142517090,0.0161743164,0.0152130127
+development64_GT_present,mass,native,mIoU,0.1551865569,-0.2794960216,-0.0621547324
+development64_GT_present,mass,native,PA,0.0030466715,0.0038350423,0.0034408569

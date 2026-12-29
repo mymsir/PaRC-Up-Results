@@ -1,0 +1,13 @@
+matching,seed,direction,C_pp
+raw,43,plus,-0.080873727
+raw,43,minus,-0.110591348
+raw,44,plus,-0.047048142
+raw,44,minus,-0.063916341
+input,43,plus,-0.056999032
+input,43,minus,-0.087149245
+input,44,plus,-0.028269835
+input,44,minus,-0.053088721
+residual,43,plus,-0.034253490
+residual,43,minus,-0.049350511
+residual,44,plus,-0.012934307
+residual,44,minus,-0.029237896

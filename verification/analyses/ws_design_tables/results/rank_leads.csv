@@ -1,0 +1,15 @@
+model,first_of_80,first_in_last_20
+A0,1,0
+A1,1,0
+A1-Global,2,0
+A2,4,0
+A2-self,11,0
+A3-F,2,0
+A3-FMean,1,0
+A3-G,6,0
+A3-G-FVcontrol,1,0
+AB-A,31,20
+P1-Mass,10,0
+P1-Select,3,0
+PaRC-Up,5,0
+PaRC-Up-Self,2,0

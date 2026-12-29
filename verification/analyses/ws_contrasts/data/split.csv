@@ -1,0 +1,3 @@
+partition,train_list,val_list,test_list,unlisted,total
+train,4963,283,1520,695,7461
+development,1088,0,613,144,1845

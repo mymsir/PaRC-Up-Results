@@ -1,0 +1,9 @@
+﻿array,model,seed,epoch,Best17_pct,Sel15_pct,source
+AB-A-Local_s43,AB-A,43,52,48.3306095940,46.9977585067,ws_decoder_counts/data/counts_18_classes.npz
+AB-A-Local_s44,AB-A,44,51,48.7477345334,47.0246206513,ws_decoder_counts/data/counts_18_classes.npz
+CTRL-DyLocal_s43,PaRC-Up,43,52,48.6712208226,47.5706692833,ws_decoder_counts/data/counts_18_classes.npz
+CTRL-DyLocal_s44,PaRC-Up,44,67,48.7076464676,46.9106117875,ws_decoder_counts/data/counts_18_classes.npz
+P1-Mass_s43,Mass,43,64,47.9293818561,46.8699331467,ws_decoder_counts/data/counts_18_classes.npz
+P1-Mass_s44,Mass,44,61,48.8309141105,46.9538968871,ws_decoder_counts/data/counts_18_classes.npz
+A1_s43,A1,43,52,47.8402974936,46.8909277104,ws_decoder_counts/data/counts_18_classes.npz
+A1_s44,A1,44,35,48.4868486003,46.7774849058,ws_decoder_counts/data/counts_18_classes.npz

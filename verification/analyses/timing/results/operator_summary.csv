@@ -1,0 +1,13 @@
+precision,operator,mean,median,size
+AMP_FP16,bilinear_and_float,0.8380150399999999,0.8277954999999999,100
+AMP_FP16,dysample_total,0.51818958,0.4925455,100
+AMP_FP16,local_concat_and_cast,0.13277789,0.12892150000000002,100
+AMP_FP16,local_conv_chain_preconcatenated,0.40702238,0.42689699999999997,100
+AMP_FP16,local_total,0.27549207,0.239906,100
+AMP_FP16,residual_add_and_cast,0.13738953,0.1307025,100
+FP32,bilinear_and_float,0.9251580300000001,0.8274575,100
+FP32,dysample_total,0.47644601000000003,0.448847,100
+FP32,local_concat_and_cast,0.13237309,0.126599,100
+FP32,local_conv_chain_preconcatenated,0.41424506,0.4274325,100
+FP32,local_total,0.46423873,0.475928,100
+FP32,residual_add_and_cast,0.13534516,0.131477,100

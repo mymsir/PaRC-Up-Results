@@ -1,0 +1,7 @@
+left,right,mean15_pp,omit1_pp,omit2_pp,top1,top2,positive_both,negative_both
+PaRC-Up,A1,0.4064342272,0.1916149572,0.0328878037,rock,gravel,6,2
+AB-A,P1-Mass,0.0992745622,-0.2254136789,-0.5088474299,gravel,fence,6,4
+A2,A0,0.0632860318,-0.0210470080,-0.0899281236,other-object,bush,2,1
+PaRC-Up,P1-Select,0.4792563265,0.3160649706,0.2402338612,fence,water,7,1
+PaRC-Up,A3-F,0.6319055414,0.3729279761,0.1784687477,structure,fence,4,3
+PaRC-Up,AB-A,0.2294509563,0.1277015700,0.0128952967,water,structure,6,2

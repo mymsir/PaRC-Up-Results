@@ -1,0 +1,7 @@
+stage,left,right,seed,selected_delta_pp,tail_delta_pp
+encoder,R3_s2_b2_k4,GSA,43,0.822459125,-0.485069000
+encoder,R3_s2_b2_k4,GSA,44,-0.533633249,-1.942596000
+encoder,R3_s2_b2_k4,GSA,mean,0.144412938,-1.213832500
+pre_OCR,P4_1,L0,43,0.222100000,-0.400000000
+pre_OCR,P4_1,L0,44,0.081400000,0.369300000
+pre_OCR,P4_1,L0,mean,0.151750000,-0.015350000

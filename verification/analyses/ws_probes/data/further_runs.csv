@@ -1,0 +1,9 @@
+method,best_epoch,best_pct,last_pct,tail10_pct,reason_not_counted
+N0_MATCH,50,49.156212,47.913902,47.918679,"N series, device unknown"
+N1_TARGET,27,49.865187,48.848154,48.787430,"N series, device unknown"
+N2_CONNECT,44,49.906527,48.619688,48.685713,"N series, device unknown"
+N3_GLOBAL,43,50.177354,48.595304,48.562564,"N series, device unknown"
+N4_DETAIL,42,49.504971,47.794906,47.792943,"N series, device unknown"
+GSA,19,49.782603,48.175422,48.101073,Separate Windows series
+V0_IDENTITY,52,49.832628,48.277261,48.257946,Separate Windows series
+V1_N1,39,49.402516,47.329803,47.375734,Separate Windows series

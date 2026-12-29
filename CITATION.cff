@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the aggregate results or verification code."
+type: dataset
+title: "PaRC-Up experimental results and verification code"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Mu
+    given-names: Yuming
+  - family-names: Guan
+    given-names: Xuemei
+  - family-names: Wang
+    given-names: Zihan
+  - family-names: Wang
+    given-names: Siwei
+repository-code: "https://github.com/mymsir/PaRC-Up-Results"
+url: "https://github.com/mymsir/PaRC-Up-Results"
+license-url: "https://github.com/mymsir/PaRC-Up-Results/blob/main/verification/LICENSES.md"
+keywords:
+  - RGB-D semantic segmentation
+  - WildScenes
+  - NYU Depth V2
+  - upsampling

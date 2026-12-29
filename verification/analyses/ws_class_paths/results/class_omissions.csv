@@ -1,0 +1,3 @@
+﻿path,left,right,mean15_pp,largest,second,largest_pp,second_pp,remaining13_s43_pp,remaining13_s44_pp,remaining13_mean_pp,source
+dynamic,PaRC-Up,A1,0.4064342273,rock,gravel,3.4139040065,2.2550679535,0.3121484548,-0.2463728473,0.0328878038,ws_decoder_counts/data/counts_18_classes.npz
+blend,AB-A,Mass,0.0992745621,gravel,fence,4.6449099373,3.4592250838,-0.6862558861,-0.3314389737,-0.5088474299,ws_decoder_counts/data/counts_18_classes.npz
